@@ -1,0 +1,14 @@
+# 1. 退出虚拟环境
+deactivate
+
+# 2. 删掉旧的 .venv（确认终端前缀没有 (.venv) 后再删）
+Remove-Item -Recurse -Force .venv
+
+# 3. 用你指定的 Python 3.10 重建
+D:\App\Python_3_10\python.exe -m venv .venv
+
+# 4. 重新激活
+.\.venv\Scripts\Activate.ps1
+
+fastapi启动命令
+uvicorn main:app --reload

@@ -1,0 +1,7 @@
+
+
+class TestAnalysisError(Exception):
+    pass
+
+
+
